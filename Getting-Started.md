@@ -13,3 +13,4 @@ If that doesn’t work for you, another option is adding a variable in a Bluepri
 
 
 Finally, call Start on the State Machine instance when you want it to begin processing. This will set the state to the initial state and begin running state logic and checking transitions.
+![](https://i.imgur.com/iU3VBWp.png)
