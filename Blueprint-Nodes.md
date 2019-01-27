@@ -1,4 +1,4 @@
-There are multiple nodes to help with state and transition logic. Right click on the context-menu in a valid graph and search for "State Machines" to display them.
+There are multiple nodes to help with state and transition logic. Right click to get the context-menu in a valid graph and search for "State Machines" to display them.
 
 ![](https://i.imgur.com/kIwa3LG.png)
 
