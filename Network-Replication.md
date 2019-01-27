@@ -2,7 +2,7 @@
 
 Network replication can be configured for State Machine Actor Components. State Machines are kept in sync by replicating the transitions across all clients. This way any special On Entered Transition logic can play out if needed on each client.
 
-![](https://imgur.com/EB4tHb6)
+![](https://i.imgur.com/EB4tHb6.png)
 
 # Network Tick Configuration
 Configure which domain you want the State Machine to tick in.
