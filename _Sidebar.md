@@ -4,14 +4,14 @@
 
 - [Getting Started](Getting-Started)
 
-[States](States)
+- [States](States)
 
-[Transitions](Transitions)
+- [Transitions](Transitions)
 
-[Instantiation and Context](Instantiation-and-Context)
+- [Instantiation and Context](Instantiation-and-Context)
 
-[Blueprint Nodes](Blueprint-Nodes)
+- [Blueprint Nodes](Blueprint-Nodes)
 
-[Network Replication](Network-Replication)
+- [Network Replication](Network-Replication)
 
-[Using with C++](Using-with-CPP)
+- [Using with C++](Using-with-CPP)
