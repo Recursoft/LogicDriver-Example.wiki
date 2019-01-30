@@ -1,10 +1,10 @@
 # Navigation
 
-- [Home](Home)
+## [Home](Home)
 
-- [Getting Started](Getting-Started)
+## [Getting Started](Getting-Started)
 
-- [States](States)
+## [States](States)
 
 - [Transitions](Transitions)
 
