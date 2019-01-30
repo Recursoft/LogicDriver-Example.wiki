@@ -8,8 +8,8 @@
 
 [Instantiation and Context](Instantiation-and-Context)
 
+[Blueprint Nodes](Blueprint-Nodes)
+
 [Network Replication](Network-Replication)
 
 [Using with C++](Using-with-CPP)
-
-[Blueprint Nodes](Blueprint-Nodes)
