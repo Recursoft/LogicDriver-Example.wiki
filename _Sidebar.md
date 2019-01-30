@@ -1,9 +1,7 @@
 # Navigation
 
 [Home](Home)
-
 ***
-
 [Getting Started](Getting-Started)
 
 [States](States)
