@@ -23,3 +23,5 @@ State Machine Components are wrappers for UObjects which also support Network Re
 
 ### Blueprint
 ![](https://i.imgur.com/MGOuNbv.png)
+
+If you uncheck "Initialize on Begin Play" make sure to call Initialize on the actor component before starting it.
