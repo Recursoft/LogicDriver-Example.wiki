@@ -1,5 +1,5 @@
 # Version 1.1
-2/21/2019
+February 21st, 2019
 ## New Features:
 ### Collapse Nodes to State Machines
 - Selected state nodes can be collapsed to a nested state machine while preserving transitions.
