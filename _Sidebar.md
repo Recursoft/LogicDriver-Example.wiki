@@ -15,3 +15,5 @@
 - [Network Replication](Network-Replication)
 
 - [Using with C++](Using-with-CPP)
+
+- [Change Log](Change-Log)
