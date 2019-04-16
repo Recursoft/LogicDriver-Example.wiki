@@ -1,3 +1,22 @@
+# Version 1.3
+April 16th, 2019 - Unreal Engine 4.20 - 4.22
+## New Features:
+### Change Tick Rate of State Machine
+- State Machines now support a variable delay in seconds between ticks.
+
+![](https://i.imgur.com/9TyESv2.png)![](https://i.imgur.com/ubEgt5f.png)![](https://i.imgur.com/OUdDtEZ.png)
+
+## Changes:
+- Added explicit Tick override option for ActorComponents.
+- Added/Removed some EditConditions around tick properties to better display when one option requires another.
+- Adding or changing a State Machine reference will default the path to the current Blueprint's folder.
+- Initializing State Machines when using nested references improved.
+
+## Bug Fixes:
+- Duplicating a top level K2 State Machine node will correctly rename it when the name is already in use.
+
+<br>
+
 # Version 1.2
 April 2nd, 2019 - Unreal Engine 4.20 - 4.22
 ## New Features:
