@@ -18,6 +18,12 @@ It is possible to nest State Machines as many times as you want. Priority is giv
 ### Hierarchical Example
 Super State Machine A changes states to sub State Machine B. Once sub B becomes active it will start the first state of sub B. On the next tick super A transitions are evaluated first. If a transition out is active it will then call On End on sub B triggering On End of the nested state.
 
+# State Machine References
+You can reference other State Machine blueprints to allow for re-usability. They function the same as nested state machines.
+* The context of the super State Machine will be passed into the reference automatically.
+* The reference will inherit the super State Machine's replication settings.
+* The system attempts to catch circular referencing, but ultimately it is up to you to make sure you don't run into an infinite loop.
+
 # Conduits
 Conduits only consist of a boolean operation which must be true before any outgoing transitions are evaluated.
 
