@@ -2,8 +2,8 @@
 August 21st, 2019 - Unreal Engine 4.21 - 4.23
 
 ## New Features:
-### Additional Transition Nodes
-- Optional transition nodes have been added to help support transition logic which may need to occur before and after evaluation such as binding to an event.
+### New Transition Nodes and Support for Event Triggers
+- Optional transition nodes have been added to help support transition logic which may need to occur before and after evaluation such as **binding to an event**.
 
   - **On Transition Initialized** (When the state leading to the transition is entered)
 
