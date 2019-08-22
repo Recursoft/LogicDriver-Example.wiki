@@ -1,3 +1,33 @@
+# Version 1.4
+August 21st, 2019 - Unreal Engine 4.21 - 4.23
+
+## New Features:
+### Additional Transition Nodes
+- Optional transition nodes have been added to help support transition logic which may need to occur before and after evaluation such as binding to an event.
+
+  - **On Transition Initialized** (When the state leading to the transition is entered)
+
+  - **On Transition Shutdown** (When the state leading to the transition is exited)
+
+   - **On Transition Pre-Evaluate** (Before each evaluation. *Performance warning*)
+
+   - **On Transition Post-Evaluate** (After each evaluation. *Performance warning*)
+
+   - **Can Transition Evaluate** Getter/Setter which can be used in the transition context. If false the transition is never evaluated and can never be taken.
+
+![image](https://user-images.githubusercontent.com/3743909/61166726-7347d980-a4e7-11e9-8754-3b234732b24e.png)
+
+## Changes:
+### GetWorld
+ - State machine instances' GetWorld implementation will now only attempt to return the context's world as this is the only world the state machine should care about. Previously it would check GEngine and the outer object. If ImplementsGetWorld was called on the state machine blueprint during design time it would fail.
+
+### GetContext
+ - State machine instances' GetContext implementation will only return the context which was set during initialize. Previously it would return the outer object if no context was set. All contexts should be set using the Initialize method.
+
+[These changes shouldn't impact use cases providing state machines are instantiated as ActorComponents or by using the CreateStateMachineInstance function.]
+
+<br>
+
 # Version 1.3
 April 16th, 2019 - Unreal Engine 4.20 - 4.22
 ## New Features:
