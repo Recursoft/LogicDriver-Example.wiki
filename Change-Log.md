@@ -1,5 +1,5 @@
-# Version 1.4
-August 21st, 2019 - Unreal Engine 4.21 - 4.23
+# Version 1.4.1
+August 26th, 2019 - Unreal Engine 4.20 - 4.23
 
 ## New Features:
 ### New Transition Nodes and Support for Event Triggers
@@ -25,6 +25,9 @@ August 21st, 2019 - Unreal Engine 4.21 - 4.23
  - State machine instances' GetContext implementation will only return the context which was set during initialize. Previously it would return the outer object if no context was set. All contexts should be set using the Initialize method.
 
 [These changes shouldn't impact use cases providing state machines are instantiated as ActorComponents or by using the CreateStateMachineInstance function.]
+
+## Bug Fixes:
+- State Machine instances have improved cleanup handling to prevent a possible crash when garbage collection occurs.
 
 <br>
 
