@@ -1,5 +1,15 @@
+# Version 1.4.2
+September 5th, 2019 - Unreal Engine 4.21 - 4.23
+
+## Bug Fixes:
+- Network crash fix for if transitions were replicated before the instance was initialized from replication.
+  - In this scenario transitions are now queued and executed after initialization.
+  - New flag `bDiscardTransitionsBeforeInitialize` added to State Machine actor components to optionally discard transitions instead.
+
+<br>
+
 # Version 1.4.1
-August 26th, 2019 - Unreal Engine 4.20 - 4.23
+August 26th, 2019 - Unreal Engine 4.20 - 4.22
 
 ## New Features:
 ### New Transition Nodes and Support for Event Triggers
