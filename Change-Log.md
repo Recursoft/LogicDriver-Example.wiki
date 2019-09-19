@@ -1,3 +1,20 @@
+# Version 1.4.3
+September 19th, 2019 - Unreal Engine 4.23
+## Changes:
+### New Platforms Whitelisted:
+- **Development**
+  - Linux
+- **Runtime**
+  - Linux
+  - PS4
+  - XboxOne
+
+## Bug Fixes:
+- Cleaned up compiler warnings on packaged builds.
+- Dirty symbol will only show up once for Blueprints on UE 4.22+
+
+<br>
+
 # Version 1.4.2
 September 5th, 2019 - Unreal Engine 4.21 - 4.23
 
