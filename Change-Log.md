@@ -1,5 +1,5 @@
 # Version 1.4.3
-September 19th, 2019 - Unreal Engine 4.23
+September 19th, 2019 - Unreal Engine 4.22 - 4.23
 ## Changes:
 ### New Platforms Whitelisted:
 - **Development**
