@@ -16,6 +16,9 @@ _WIP page_
   - `GetNestedActiveStateGuid, GetAllCurrentStateGuids`
   - `LoadFromState, LoadFromMultipleStates`
 
+### Comment Bubbles
+- State nodes now can have comment bubbles
+
 ### Added Helpers to Retrieve State/Transition Information from a State Machine Graph
 - GetStateInfo
 - GetTransitionInfo
@@ -24,5 +27,14 @@ _WIP page_
 - OnTransitionTaken, OnStateChange, and OnStateMachineUpdated
 - Arguments consist of new Blueprint friendly helper structs
 
+### Enhancements
+- State nodes will better validate and display errors
+
+- State machine references will no longer default to an empty nested state machine when a reference is forcibly deleted and instead stay in an error state to allow the reference to be changed
+
+- Organized blueprint functions into different categories
+
 ### Bug Fixes
 - Fixed state machine references ticking independently of parent
+
+- Fixed `Promote to Variable` not displaying on some node pins
