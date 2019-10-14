@@ -1,3 +1,89 @@
+
+***
+
+# Version 1.5
+October 14th, 2019 - Unreal Engine 4.21 - 4.23
+
+## New Features:
+### Intermediate Reference Graphs
+- State machine references now support an intermediate graph to allow direct control over the reference.
+- The context of the reference can be changed.
+
+![](https://i.imgur.com/JQOaFNx.png)
+
+- A new optional node `Get State Machine Reference` is available in this graph.
+  - Reference variables can be read or set from here.
+- An optional entry point `On State Machine Start` is available for initializing properties.
+  - This fires when the root state machine of the blueprint owning the reference starts.
+
+![](https://i.imgur.com/OXHeiGG.png)
+
+### Save & Restore States
+- The guid of the active state can be easily retrieved for serialization.
+  - `GetNestedActiveStateGuid`
+- To restore a state machine to its previous state it only needs the active guid and will automatically set initial states of all affected state machines.
+  - `LoadFromState`
+- If the current state of a nested state machine which doesn't contain the active state is important use `GetAllCurrentStateGuids` and `LoadFromMultipleStates`.
+  - Normally nested state machines clear their state on exit. Added `bReuseCurrentState` and `bReuseIfNotEndState` flags to state machine nodes to allow this behavior to change.
+
+### Editor Settings
+- Color and debug information can now be configured.
+![](https://i.imgur.com/WQQIi0y.png)
+
+### Comment Bubbles
+- State nodes now support standard comment bubbles.
+
+![](https://i.imgur.com/gLCQARg.png)
+
+### Added Helpers to Retrieve State and Transition Information from a State Machine Graph
+- `GetStateInfo` and `GetTransitionInfo`
+- Retrieve blueprint friendly read only structs containing helpful information.
+- Any contained guids can be checked against the instance itself with `TryGetStateInfo` or `TryGetTransitionInfo`.
+
+![](https://imgur.com/HaYmfSd.png)
+![](https://imgur.com/9GalhYk.png)
+
+### New Common State Machine Events
+- Added OnTransitionTaken, OnStateChange, and OnStateMachineUpdated events to instances and components.
+- State and transition events include the new blueprint friendly structs as parameters.
+
+### Replace With... 
+- Added `Replace With` sub menu for converting the selected node to another type while preserving transitions.
+- This is destructive to the node and its contents.
+![](https://imgur.com/SQFEDED.png)
+
+## Changes:
+- State nodes will better validate and display errors.
+- State machine references will no longer default to an empty nested state machine when a reference is forcibly deleted and instead stay in an error state to allow the reference to be changed.
+- Organized blueprint functions into different categories.
+- Blueprint helper nodes will now display which state they represent.
+- State machine instances have more general helper functions exposed in C++ and blueprints to retrieve information such as current states or all referenced instances.
+- Improved descriptions of Tick overrides to better reflect what they actually change.
+  - They have always affected the Update rate of a state machine but do not affect overloaded Tick functions.
+
+- New Platforms Whitelisted:
+  - **Development**
+    - Linux
+  - **Runtime**
+    - Linux
+    - PS4
+    - XboxOne
+    - Switch
+    - TVOS
+
+  - Linux has been tested and is supported. No testing has been performed on the other platforms.
+
+## Bug Fixes:
+- Fixed state machine references ticking independently of the parent which could cause state machines to update twice per tick.
+  - Added `bAllowIndependentTick` which defaults to false and `bCallTickOnManualUpdate` which defaults to true.
+  - The new default behavior should fix the issue while not breaking uses of Tick overload on references. However be sure the Parent Tick is still called if you overload Tick.
+
+- Fixed `Promote to Variable` not displaying on some node pins.
+
+<br>
+
+***
+
 # Version 1.4.3
 September 19th, 2019 - Unreal Engine 4.22 - 4.23
 ## Changes:
@@ -15,6 +101,8 @@ September 19th, 2019 - Unreal Engine 4.22 - 4.23
 
 <br>
 
+***
+
 # Version 1.4.2
 September 5th, 2019 - Unreal Engine 4.21 - 4.23
 
@@ -24,6 +112,8 @@ September 5th, 2019 - Unreal Engine 4.21 - 4.23
   - New flag `bDiscardTransitionsBeforeInitialize` added to State Machine actor components to optionally discard transitions instead.
 
 <br>
+
+***
 
 # Version 1.4.1
 August 26th, 2019 - Unreal Engine 4.20 - 4.22
@@ -58,6 +148,8 @@ August 26th, 2019 - Unreal Engine 4.20 - 4.22
 
 <br>
 
+***
+
 # Version 1.3
 April 16th, 2019 - Unreal Engine 4.20 - 4.22
 ## New Features:
@@ -76,6 +168,8 @@ April 16th, 2019 - Unreal Engine 4.20 - 4.22
 - Duplicating a top level K2 State Machine node will correctly rename it when the name is already in use.
 
 <br>
+
+***
 
 # Version 1.2
 April 2nd, 2019 - Unreal Engine 4.20 - 4.22
@@ -98,6 +192,8 @@ April 2nd, 2019 - Unreal Engine 4.20 - 4.22
 - Removed EditAnywhere from some properties which weren't intended to be modified manually.
 
 <br>
+
+***
 
 # Version 1.1
 February 21st, 2019 - Unreal Engine 4.19 - 4.21
