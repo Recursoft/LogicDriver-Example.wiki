@@ -1,6 +1,3 @@
-
-***
-
 # Version 1.5
 October 14th, 2019 - Unreal Engine 4.21 - 4.23
 
