@@ -44,4 +44,19 @@ Conduits only consist of a boolean operation which must be true before any outgo
 Clicking on a state will let you configure any properties of that state.
 
 ### Always Update
-Ensures that the On Update method is always called at least once before exiting a state. Without this it is possible the update method may not be called in the scenario where a state starts and then on the next tick it completes.
+- Ensures that the On Update method is always called at least once before exiting a state. Without this it is possible the update method may not be called in the scenario where a state starts and then on the next tick it completes.
+
+### Reuse Current State (State Machines)
+- When true the current state is reused when the state machine exits and restarts.
+- When false the current state is cleared on end and the initial state used on start.
+- References will inherit this behavior.
+
+### Reuse if Not End State (Requires ReuseCurrentState)
+- Do not reuse if in an end state.
+- References will inherit this behavior.
+
+### Allow Independent Tick (References)
+- Allows the state machine reference to tick on its own.
+
+### Call Tick on Manual Update (References)
+- The Update method will call Tick only if Update was not called by native Tick.
