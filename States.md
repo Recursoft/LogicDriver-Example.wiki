@@ -24,6 +24,19 @@ You can reference other State Machine blueprints to allow for re-usability. They
 * The reference will inherit the super State Machine's replication settings.
 * The system attempts to catch circular referencing, but ultimately it is up to you to make sure you don't run into an infinite loop.
 
+## Intermediate Graphs
+State machine references can optionally have an intermediate graph. This allows you to hook into entry points for when the reference starts, updates, or ends.
+
+![](https://i.imgur.com/JQOaFNx.png)
+
+- The context of the reference can be changed.
+- An optional node `Get State Machine Reference` is available in this graph.
+  - Reference variables can be read or set from here.
+- An optional entry point `On State Machine Start` is available for initializing properties.
+  - This fires when the root state machine of the blueprint owning the reference starts.
+
+![](https://i.imgur.com/OXHeiGG.png)
+
 # Conduits
 Conduits only consist of a boolean operation which must be true before any outgoing transitions are evaluated.
 
