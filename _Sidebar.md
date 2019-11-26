@@ -18,4 +18,6 @@
 
 - [Using with C++](Using-with-CPP)
 
+- [Roadmap](Roadmap)
+
 - [Change Log](Change-Log)
