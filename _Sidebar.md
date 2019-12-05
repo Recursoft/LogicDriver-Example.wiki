@@ -6,6 +6,8 @@
 
 - [States](States)
 
+- [Saving & Restoring](SavingStates)
+
 - [Transitions](Transitions)
 
 - [Instantiation and Context](Instantiation-and-Context)
