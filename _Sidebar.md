@@ -6,7 +6,7 @@
 
 - [States](States)
 
-- [Saving & Restoring](SavingStates)
+- [Saving & Restoring States](Saving-and-Restoring-States)
 
 - [Transitions](Transitions)
 
