@@ -20,6 +20,8 @@
 
 - [Using with C++](Using-with-CPP)
 
+- [Repository Access & Engine Compatibility](Private-Repository-Access-&-Engine-Compatibility)
+
 - [Roadmap](Roadmap)
 
 - [Change Log](Change-Log)
