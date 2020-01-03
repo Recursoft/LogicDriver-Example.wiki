@@ -39,7 +39,7 @@ Not yet released - Pending Review - Unreal Engine 4.22 - 4.24
 ## Bug Fixes
 - Fixed crash from copying and pasting a nested state machine node which contained another nested state machine.
 - Nested state machines which had bReuseState checked will no longer incorrectly call StartState when EndState is called.
-- Delete Unused Variables and Referesh All Nodes should work.
+- `Delete Unused Variables` and `Refresh All Nodes` now work.
 - Creating a new state machine blueprint from any other means than the content context menu should now correctly setup the blueprint.
 - Copy and pasting Transitions or State Machine Nodes will correctly generate a new Guid.
 
