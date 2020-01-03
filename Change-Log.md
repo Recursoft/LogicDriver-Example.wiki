@@ -1,5 +1,8 @@
 # Version 1.6
-Pending Review - Unreal Engine 4.22 - 4.24
+Not yet released - Pending Review - Unreal Engine 4.22 - 4.24
+
+**_This version has changes which may impact current users_**: [Guid Changes](https://github.com/Recursoft/LogicDriver-Example/wiki/Change-Log#guid-calculation-improvements) and [Reference Changes](https://github.com/Recursoft/LogicDriver-Example/wiki/Change-Log#multiple-same-type-references-always-instantiate)
+
 
 ## New Features:
 ### Reference Templates
@@ -18,15 +21,15 @@ Pending Review - Unreal Engine 4.22 - 4.24
 - Same tick processing can be especially useful for Conduit nodes. However, be careful of your logic paths if you enable this feature. This behavior can be chained which could allow multiple states and transitions to execute in one tick which may effect performance or lead to a blocking infinite loop. To help prevent that self transitions always default to running on the next tick.
 
 ## Enhancements
-### Multiple Same Type References Always Instantiate
-- References of the same class in a single blueprint will always instantiate new instances. This use case wasn't well supported previously and the same instance would be reused. With state machines being able to reuse states, retrieve states for serialization, and now the use of templates this behavior has to change.
-- Circular referencing is completely restricted now. It was never supported before but had some logic which allowed it to work under certain conditions.
-- There is an advanced reference option `Reuse Reference` if the old behavior is desired, but it is not recommended.
-
 ### Guid Calculation Improvements
 - Each node in a graph is supposed to be unique which allows for quick retrieval and is useful in saving or reloading states. With the introduction of multiple parent graphs or same type references it's possible Guids could be duplicated so how the final Guid is calculated has changed to ensure it is unique.
 - **If you are using any Guid retrieval introduced in 1.5 for saving or reloading states you don't have to make any changes, but any existing run-time save data using the Guids won't load into 1.6 until they are saved using the 1.6 run-time.**
 - The state machine compiler will now automatically fix nodes that have duplicate ids and will display a warning if it does. This can happen if a blueprint was duplicated and then re-parented to the original. There was also a bug where certain nodes that were duplicated wouldn't generate a new Guid.
+
+### Multiple Same Type References Always Instantiate
+- References of the same class in a single blueprint will always instantiate new instances. This use case wasn't well supported previously and the same instance would be reused. With state machines being able to reuse states, retrieve states for serialization, and now the use of templates this behavior has to change.
+- Circular referencing is completely restricted now. It was never supported before but had some logic which allowed it to work under certain conditions.
+- There is an advanced reference option `Reuse Reference` if the old behavior is desired, but it is not recommended.
 
 ### Misc
 - Opening a reference from a graph node while debugging will maintain the current debug object.
