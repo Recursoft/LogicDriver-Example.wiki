@@ -1,5 +1,51 @@
+# Version 1.6
+Pending Review - Unreal Engine 4.22 - 4.24
+
+## New Features:
+### Reference Templates
+- State machine references now support archetypes to load default values which can be set from the details panel.
+- This is useful for quickly setting static default values. For advanced configuration the intermediate graph is recommended.
+![](https://i.imgur.com/jEYoi8g.png)
+
+### Inheritance Improvement: Call Parent State Machine from Child
+- Child Blueprints now support adding a State Machine Parent node which can select the desired parent from the details panel.
+- This effectively clones the parent graph into the child instance.
+![](https://i.imgur.com/wXYbRPu.png)
+
+### Transitions Can Evaluate on the Same Tick as Start State
+- All state nodes have an advanced configuration option `Eval Transitions on Start` which allows a state to process transitions immediately after it is started. Normally this occurs on the next tick.
+- Transitions have an advanced configuration option `Can Eval with Start State` which if false prevents transitions from being evaluated on the same tick.
+- Same tick processing can be especially useful for Conduit nodes. However, be careful of your logic paths if you enable this feature. This behavior can be chained which could allow multiple states and transitions to execute in one tick which may effect performance or lead to a blocking infinite loop. To help prevent that self transitions always default to running on the next tick.
+
+## Enhancements
+### Multiple Same Type References Always Instantiate
+- References of the same class in a single blueprint will always instantiate new instances. This use case wasn't well supported previously and the same instance would be reused. With state machines being able to reuse states, retrieve states for serialization, and now the use of templates this behavior has to change.
+- Circular referencing is completely restricted now. It was never supported before but had some logic which allowed it to work under certain conditions.
+- There is an advanced reference option `Reuse Reference` if the old behavior is desired, but it is not recommended.
+
+### Guid Calculation Improvements
+- Each node in a graph is supposed to be unique which allows for quick retrieval and is useful in saving or reloading states. With the introduction of multiple parent graphs or same type references it's possible Guids could be duplicated so how the final Guid is calculated has changed to ensure it is unique.
+- **If you are using any Guid retrieval introduced in 1.5 for saving or reloading states you don't have to make any changes, but any existing run-time save data using the Guids won't load into 1.6 until they are saved using the 1.6 run-time.**
+- The state machine compiler will now automatically fix nodes that have duplicate ids and will display a warning if it does. This can happen if a blueprint was duplicated and then re-parented to the original. There was also a bug where certain nodes that were duplicated wouldn't generate a new Guid.
+
+### Misc
+- Opening a reference from a graph node while debugging will maintain the current debug object.
+- Graph headers will display the node type in the name. Previously this was limited to only states and transitions.
+- Creating new state machine blueprints will automatically create and wire a parent tick node.
+
+## Bug Fixes
+- Fixed crash from copying and pasting a nested state machine node which contained another nested state machine.
+- Nested state machines which had bReuseState checked will no longer incorrectly call StartState when EndState is called.
+- Delete Unused Variables and Referesh All Nodes should work.
+- Creating a new state machine blueprint from any other means than the content context menu should now correctly setup the blueprint.
+- Copy and pasting Transitions or State Machine Nodes will correctly generate a new Guid.
+
+<br>
+
+***
+
 # Version 1.5
-October 14th, 2019 - Unreal Engine 4.21 - 4.23
+October 14th, 2019 - Unreal Engine 4.21 - 4.24
 
 ## New Features:
 ### Intermediate Reference Graphs
