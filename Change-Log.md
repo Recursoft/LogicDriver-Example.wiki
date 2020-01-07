@@ -1,5 +1,5 @@
 # Version 1.6
-Not yet released - Pending Review - Unreal Engine 4.22 - 4.24
+January 7th, 2020 - Unreal Engine 4.22 - 4.24
 
 **_This version has changes which may impact current users_**: [Guid Changes](https://github.com/Recursoft/LogicDriver-Example/wiki/Change-Log#guid-calculation-improvements) and [Reference Changes](https://github.com/Recursoft/LogicDriver-Example/wiki/Change-Log#multiple-same-type-references-always-instantiate)
 
