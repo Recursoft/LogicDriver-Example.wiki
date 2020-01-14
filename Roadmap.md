@@ -3,8 +3,11 @@
 - If you have a feature request please create an issue or email support@recursoft.net
 
 ## Next:
-### State Machine Reference Templates
-- Support for archetypes and default values directly in the property window.
+### Improved Event Support
+- Easily bind delegates within transitions.
+
+### Custom State Classes
+- Create classes which can be assigned to states.
 
 ## On Hold:
 ### State Local Variables
