@@ -11,3 +11,10 @@ True once a state has updated at least once.
 
 ## Time in State
 The total time the current state has been active. Requires correct Delta Seconds passed into Update if tick is disabled or overridden.
+
+## GetStateInfo and GetTransitionInfo
+- Retrieve blueprint friendly read only structs containing helpful information.
+- Any contained guids can be checked against the instance itself with `TryGetStateInfo` or `TryGetTransitionInfo`.
+
+![](https://imgur.com/HaYmfSd.png)
+![](https://imgur.com/9GalhYk.png)
