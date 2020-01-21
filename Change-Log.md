@@ -1,3 +1,14 @@
+# Version 1.6.1
+January 21st, 2020 - Unreal Engine 4.24
+
+## Bug Fixes (Only needed for 4.24):
+- Modifying a parent state machine will no longer cause children state machines that haven't been recompiled to have an invalid guid during initialization.
+- All children which reference a parent graph will be marked dirty when the parent is compiled.
+
+<br>
+
+***
+
 # Version 1.6
 January 7th, 2020 - Unreal Engine 4.22 - 4.24
 
