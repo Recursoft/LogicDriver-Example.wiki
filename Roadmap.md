@@ -29,8 +29,8 @@
 - Setting default values here will automatically set the default values of the node template.
   - This allows editor specific logic to apply, such as changing the icon based on an enum, number, etc.
 
-![](https://i.imgur.com/HyzNOWR.gif)
-![](https://i.imgur.com/dMkZkdw.gif)
+<img width="320" src="https://i.imgur.com/HyzNOWR.png">
+<img width="320" src="https://i.imgur.com/dMkZkdw.png">
 
 - Variables or pure return functions can be drag & dropped on to the node.
 
@@ -40,8 +40,6 @@
 - Creates an instanced graph that returns formatted text.
 
 ![](https://i.imgur.com/7pkC9jP.gif)
-
-<img height="500" align="right" title="Customize the widget display" src="https://i.imgur.com/6ZvHqZp.png">
 
 - Drag and drop member variables or pure blueprint functions with a return value over the text box to auto place them in the graph.
   - If the value isn't already text it tries to auto cast it.
