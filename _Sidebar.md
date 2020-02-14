@@ -22,6 +22,6 @@
 
 - [Repository Access & Custom Builds](Private-Repository-Access-&-Custom-Builds)
 
-- [2.0-Preview](Roadmap)
+- [2.0 Preview](Roadmap)
 
 - [Change Log](Change-Log)
