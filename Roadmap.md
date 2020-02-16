@@ -66,12 +66,3 @@
 * The context class must be chosen as this information is only known at run-time.
 
 ![](https://i.imgur.com/Ng58ggD.png)
-
-
-## Planned Features
-- These are planned but not guaranteed.
-- If you have a feature request please create an issue or email support@recursoft.net
-
-## On Hold:
-### State Local Variables
-- This feature needs to be put on hold due to engine limitations regarding local variables. Instead support for separate state classes and private member variables will likely replace it.
