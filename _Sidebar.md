@@ -20,7 +20,7 @@
 
 - [Using with C++](Using-with-CPP)
 
-- [Repository Access & Custom Builds](Private-Repository-Access-&-Custom-Builds)
+- [Private Repository & Beta Access](Private-Repository-Access-&-Custom-Builds)
 
 - [2.0 Preview](Roadmap)
 
