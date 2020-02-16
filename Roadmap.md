@@ -1,4 +1,5 @@
-# 2.0 Preview
+# [2.0 Preview](https://recursoft.net/logicdriver2)
+
 1. [Custom Nodes](#create-custom-node-classes)
 1. [Node Variables](#expose-any-variable-directly-on-the-node)
 1. [Text Properties](#text-graph-properties)
