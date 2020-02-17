@@ -1,4 +1,4 @@
-# [2.0 Preview](https://recursoft.net/logicdriver2)
+# [2.0 Preview](https://logicdriver.recursoft.net/version2)
 
 1. [Custom Nodes](#create-custom-node-classes)
 1. [Node Variables](#expose-any-variable-directly-on-the-node)
