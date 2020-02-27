@@ -6,11 +6,11 @@
 
 - [States](States)
 
-- [Saving & Restoring States](Saving-and-Restoring-States)
-
 - [Transitions](Transitions)
 
 - [Instantiation and Context](Instantiation-and-Context)
+
+- [Saving & Restoring States](Saving-and-Restoring-States)
 
 - [Blueprint Nodes](Blueprint-Nodes)
 
