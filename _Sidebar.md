@@ -1,27 +1,5 @@
 # Navigation
 
-- [Home](Home)
+- [View Documentation](https://logicdriver.recursoft.net/docs/)
 
-- [Getting Started](Getting-Started)
-
-- [States](States)
-
-- [Transitions](Transitions)
-
-- [Instantiation and Context](Instantiation-and-Context)
-
-- [Saving & Restoring States](Saving-and-Restoring-States)
-
-- [Blueprint Nodes](Blueprint-Nodes)
-
-- [Network Replication](Network-Replication)
-
-- [Inheritance](Inheritance)
-
-- [Using with C++](Using-with-CPP)
-
-- [Private Repository & Beta Access](Private-Repository-Access-&-Custom-Builds)
-
-- [2.0 Preview](Roadmap)
-
-- [Change Log](Change-Log)
+- [Private Repository Access](Private-Repository-Access-&-Custom-Builds)
