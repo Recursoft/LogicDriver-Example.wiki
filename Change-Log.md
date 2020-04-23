@@ -1,3 +1,10 @@
+### Changelog moved to
+https://logicdriver.recursoft.net/docs/pages/changelog/
+
+<br>
+
+***
+
 # Version 1.6.1
 January 21st, 2020 - Unreal Engine 4.24
 
