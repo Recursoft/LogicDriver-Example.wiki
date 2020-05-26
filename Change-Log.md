@@ -1,5 +1,5 @@
 ### Changelog moved to
-https://logicdriver.recursoft.net/docs/pages/changelog/
+https://logicdriver.recursoft.net/docs/pages/prochangelog/
 
 <br>
 
