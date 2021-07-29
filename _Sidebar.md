@@ -1,3 +1,3 @@
 # Navigation
 
-- [View Documentation](https://logicdriver.recursoft.net/docs/)
+- [View Documentation](https://logicdriver.com/docs/)
